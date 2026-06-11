@@ -1,0 +1,7 @@
+{
+  "name": "Smart Remote Pro",
+  "description": "Luxury Universal TV & Home Remote Control featuring advanced Wi-Fi controller, IR blaster helper, AI Smart Assistant powered by Gemini, Cast console, and automated workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
